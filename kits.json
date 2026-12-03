@@ -1,0 +1,19 @@
+{
+  "mini": {
+    "slip_checklist": [
+      "Printed body",
+      "2 M3 brass heat-set inserts",
+      "2 M3 screws",
+      "1 trapezoid blade"
+    ],
+    "shop_html": "No bench hold-down holes and no spare-blade pocket. Comes with 2 M3 brass heat-set inserts, 2 M3 screws and 1 trapezoid blade."
+  },
+  "full-size": {
+    "slip_checklist": [
+      "Printed body with 3 M3 brass threaded inserts",
+      "3 M3 screws",
+      "2 trapezoid blades"
+    ],
+    "shop_html": "<div class=\"card\"><b>Tintlife TruEdge body</b>3D-printed in your colour, with 3 M3 brass threaded inserts and a unique serial number (TE-0001 style).</div>\n<div class=\"card\"><b>2 trapezoid blades</b>Standard utility (trapezoid) blades. Flip or swap when one dulls.</div>\n<div class=\"card\"><b>3 M3 screws</b>Holds the blade and a spare in place.</div>"
+  }
+}
